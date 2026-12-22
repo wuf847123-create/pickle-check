@@ -2,7 +2,7 @@
 
 [![make.fun · u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
 [![make.fun rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/wuf847123-create/pickle-check/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/leaderboard)
-[![make.fun reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/wuf847123-create/pickle-check/reward.svg)](https://make.fun/bounty/u-crisp-writes-your-dating-855b2c2d)
+[![make.fun reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/wuf847123-create/pickle-check/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
 
 Entry for the make.fun bounty
 [Your Fridge Writes Your Dating Profile](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d).
